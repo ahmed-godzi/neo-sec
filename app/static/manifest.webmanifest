@@ -1,0 +1,11 @@
+{
+  "name": "Neo Sec — Smart Security & Community Management",
+  "short_name": "Neo Sec",
+  "description": "Unit-centered compound security and community operations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071a31",
+  "theme_color": "#071a31",
+  "icons": [{"src":"/static/icons/neo-sec.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
+

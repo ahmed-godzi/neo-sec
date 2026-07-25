@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Secure sign in{% endblock %}
+{% block auth_content %}
+<main class="login-shell">
+  <section class="login-visual">
+    <div class="visual-brand"><span class="brand-mark">N</span><strong>Neo Sec</strong></div>
+    <div class="visual-copy"><span class="eyebrow light">CONNECTED COMMUNITY OPERATIONS</span><h1>Everything starts<br>with the <em>Unit Number.</em></h1><p>One intelligent workspace for security, handover, community, documents and operational insight.</p></div>
+    <div class="visual-stats"><div><strong>360°</strong><span>Unit visibility</span></div><div><strong>Live</strong><span>Operational data</span></div><div><strong>Secure</strong><span>Role-based access</span></div></div>
+  </section>
+  <section class="login-panel">
+    <form method="post" class="login-card">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <span class="eyebrow">SECURE WORKSPACE</span><h2>Welcome back</h2><p>Sign in to enter the Neo Sec command center.</p>
+      <label>Username or email<input name="identity" type="text" autocomplete="username" required autofocus placeholder="admin"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="••••••••••••"></label>
+      <div class="form-between"><label class="check"><input name="remember" type="checkbox"> Keep me signed in</label><span class="muted">Protected access</span></div>
+      <button class="btn btn-primary btn-block" type="submit">Sign in securely <span>→</span></button>
+      <div class="demo-credentials"><strong>First local sign-in</strong><span>admin / ChangeMe123!</span><small>Change this password before deployment.</small></div>
+    </form>
+    <footer>Neo Sec · Smart Security & Community Management</footer>
+  </section>
+</main>
+{% endblock %}
+

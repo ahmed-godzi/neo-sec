@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+instance/*
+!instance/.gitkeep
+uploads/*
+!uploads/.gitkeep
+.pytest_cache/
+htmlcov/
+*.db
+

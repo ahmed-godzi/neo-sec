@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }}{% endblock %}
+{% block content %}<div class="error-page"><span>{{ code }}</span><h1>{{ message }}</h1><p>The event has been handled safely. Return to your workspace and try another action.</p><a class="btn btn-primary" href="{{ url_for('main.dashboard') }}">Back to dashboard</a></div>{% endblock %}
+
